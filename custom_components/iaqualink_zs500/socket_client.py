@@ -132,8 +132,8 @@ class ZodiacSocketClient:
 
         # Refresh login to get a fresh IdToken.
         await self._api.relogin()
-        id_token = self._api._id_token
-        self._token_expire_at = self._api._id_token_expiry
+        id_token = self._api.id_token
+        self._token_expire_at = self._api.id_token_expiry
 
         if not id_token:
             raise ConnectionError("No IdToken available after login")

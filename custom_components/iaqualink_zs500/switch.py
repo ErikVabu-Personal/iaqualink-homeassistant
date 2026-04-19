@@ -68,7 +68,9 @@ async def async_setup_entry(
     entry: ConfigEntry,
     async_add_entities: AddEntitiesCallback,
 ) -> None:
-    coordinator: Z500Coordinator = hass.data[DOMAIN][entry.entry_id]["coordinator"]
+    coordinator = hass.data[DOMAIN][entry.entry_id].get("coordinator")
+    if coordinator is None:
+        return  # Not a heat-pump entry
     async_add_entities(Z500Switch(coordinator, d) for d in _SWITCHES)
 
 

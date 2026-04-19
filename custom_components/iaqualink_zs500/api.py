@@ -62,6 +62,14 @@ class IAqualinkClient:
         return self._user_id
 
     @property
+    def id_token(self) -> str | None:
+        return self._id_token
+
+    @property
+    def id_token_expiry(self) -> float:
+        return self._id_token_expiry
+
+    @property
     def aws_credentials(self) -> dict[str, str] | None:
         """Temporary AWS IAM credentials for AWS IoT access.
 
