@@ -1,0 +1,73 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to iAqualink",
+        "description": "Use the same email & password as the iAqualink mobile app.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "pick_device": {
+        "title": "Select device",
+        "description": "Choose the device to add (heat pump or robot).",
+        "data": {
+          "serial": "Device"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password rejected by iAqualink.",
+      "cannot_connect": "Could not reach iAqualink servers.",
+      "no_devices": "No supported device found on this account."
+    },
+    "abort": {
+      "already_configured": "Device is already configured.",
+      "device_missing": "That device is no longer visible on the account."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling",
+        "data": {
+          "scan_interval": "Poll interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "heat_pump": {
+        "name": "Heat pump"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Power"
+      }
+    },
+    "sensor": {
+      "water_temperature": {"name": "Water temperature"},
+      "air_temperature":   {"name": "Air temperature"},
+      "setpoint":          {"name": "Setpoint"},
+      "mode":              {"name": "Mode"},
+      "running_state":     {"name": "Running state"},
+      "robot_state":       {"name": "State"},
+      "robot_cycle":       {"name": "Cleaning mode"},
+      "robot_canister":    {"name": "Canister"},
+      "robot_error_code":  {"name": "Error code"},
+      "robot_error_state": {"name": "Error state"},
+      "robot_total_hours": {"name": "Total hours"},
+      "robot_firmware":    {"name": "Robot firmware"},
+      "robot_device_firmware": {"name": "Device firmware"},
+      "robot_equipment_id":    {"name": "Equipment ID"}
+    },
+    "vacuum": {
+      "robot": {
+        "name": "Robot"
+      }
+    }
+  }
+}

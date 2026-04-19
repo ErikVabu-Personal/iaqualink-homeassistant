@@ -1,0 +1,13 @@
+{
+  "domain": "iaqualink_zs500",
+  "name": "iAqualink Z500 iQ & VRF Robot",
+  "version": "0.4.0",
+  "documentation": "https://github.com/local/iaqualink_zs500",
+  "issue_tracker": "https://github.com/local/iaqualink_zs500/issues",
+  "codeowners": ["@local"],
+  "config_flow": true,
+  "iot_class": "cloud_push",
+  "integration_type": "hub",
+  "dependencies": [],
+  "requirements": ["paho-mqtt>=1.6.1", "websocket-client>=1.6.0"]
+}

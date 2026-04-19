@@ -1,0 +1,8 @@
+{
+  "name": "iAqualink Z500 iQ Heat Pump",
+  "content_in_root": false,
+  "render_readme": true,
+  "homeassistant": "2024.4.0",
+  "iot_class": "cloud_polling",
+  "country": ["ES", "FR", "IT", "DE", "NL", "BE", "PT", "GB", "AU", "ZA"]
+}
